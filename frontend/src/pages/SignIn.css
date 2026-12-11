@@ -1,0 +1,40 @@
+.signin-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.signin-card {
+  width: min(100%, 400px);
+  padding: 40px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.signin-title {
+  margin: 0 0 24px;
+  font-size: 32px;
+}
+
+.signin-card h2 {
+  margin-bottom: 24px;
+}
+
+.signin-button {
+  width: 100%;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #0a66c2;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.signin-button:hover {
+  background: #004182;
+}

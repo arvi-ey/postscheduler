@@ -1,0 +1,9 @@
+{
+  "name": "postscheduler",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "client": "npm --prefix frontend run dev",
+    "server": "npm --prefix backend run dev"
+  }
+}
